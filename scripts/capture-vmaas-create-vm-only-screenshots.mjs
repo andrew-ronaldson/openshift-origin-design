@@ -70,7 +70,7 @@ async function main() {
   }
 
   await page.locator('#btn-create').click();
-  await page.waitForSelector('#overlay.pf-m-open', { timeout: 5000 });
+  await page.waitForSelector('#view-wizard.pf-m-active', { timeout: 5000 });
   await page.waitForTimeout(400);
 
   // Select template grid — no drawer open (avoids cards cut by drawer)
